@@ -1,8 +1,8 @@
 # Jumpstart Holds the Cables
 
-[![make.fun competition u-jefflie-santa-s-backup-reindeer-the-one-line-naming-ec9b84ce](https://img.shields.io/badge/make.fun-u--jefflie--santa--s--backup--reindeer--the--one--line--naming--ec9b84ce-blue)](https://make.fun/competitions/u-jefflie-santa-s-backup-reindeer-the-one-line-naming-ec9b84ce)
-[![submission iqbalrebel27 reindeer-final-1226 u-jefflie-santa-s-backup-reindeer-the-one-line-naming-ec9b84ce](https://img.shields.io/badge/submission-iqbalrebel27%2Freindeer--final--1226-green)](https://make.fun/competitions/u-jefflie-santa-s-backup-reindeer-the-one-line-naming-ec9b84ce)
-[![deadline 2026-12-27 u-jefflie-santa-s-backup-reindeer-the-one-line-naming-ec9b84ce](https://img.shields.io/badge/deadline-2026--12--27-orange)](https://make.fun/competitions/u-jefflie-santa-s-backup-reindeer-the-one-line-naming-ec9b84ce)
+[![make.fun bounty](https://make.fun/badge/u-jefflie-santa-s-backup-reindeer-the-one-line-naming-ec9b84ce.svg)](https://make.fun/bounty/u-jefflie-santa-s-backup-reindeer-the-one-line-naming-ec9b84ce)
+[![rank](https://make.fun/badge/u-jefflie-santa-s-backup-reindeer-the-one-line-naming-ec9b84ce/iqbalrebel27/reindeer-final-1226/rank.svg)](https://make.fun/bounty/u-jefflie-santa-s-backup-reindeer-the-one-line-naming-ec9b84ce)
+[![reward](https://make.fun/badge/u-jefflie-santa-s-backup-reindeer-the-one-line-naming-ec9b84ce/iqbalrebel27/reindeer-final-1226/reward.svg)](https://make.fun/bounty/u-jefflie-santa-s-backup-reindeer-the-one-line-naming-ec9b84ce)
 
 One-line naming entry for **Santa's Backup Reindeer** on make.fun
 (competition `u-jefflie-santa-s-backup-reindeer-the-one-line-naming-ec9b84ce`).
